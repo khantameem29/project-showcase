@@ -6,8 +6,8 @@ A single, self-contained page that walks through my two main projects with phone
 
 ## Projects
 
-- **CollabX** — student project collaboration hub (Kanban boards, real-time chat with Socket.io, JWT roles, file sharing). Live: https://frontend-iota-liart-82.vercel.app · Code: https://github.com/khantameem29/Collabxx
-- **Finora** — AI-powered finance habit tracker (financial health dashboard, AI spending insights, savings predictions). Live: https://finora-app.netlify.app
+- **CollabX** — student project collaboration hub (Kanban boards, real-time chat with Socket.io, JWT roles, file sharing). Live: https://khantameem29.github.io/collabxx/ · Code: https://github.com/khantameem29/Collabxx
+- **Finora** — AI-powered finance habit tracker (financial health dashboard, AI spending insights, savings predictions). Live: https://khantameem29.github.io/finora/
 
 ## Use offline
 
